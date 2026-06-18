@@ -1,0 +1,28 @@
+{
+  "name": "bgm-themes",
+  "displayName": "BGM Themes",
+  "description": "BGM color themes for VS Code",
+  "version": "1.0.0",
+  "publisher": "BGM",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "BGM Dark",
+        "uiTheme": "vs-dark",
+        "path": "./bgm-dark-vscode.json"
+      },
+      {
+        "label": "BGM Light",
+        "uiTheme": "vs",
+        "path": "./bgm-light-vscode.json"
+      }
+    ]
+  }
+}

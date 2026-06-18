@@ -1,0 +1,14 @@
+<idea-plugin>
+  <id>bgm-themes</id>
+  <name>BGM Themes</name>
+  <version>1.0.0</version>
+  <vendor>Brian</vendor>
+  <description><![CDATA[
+    BGM color themes for JetBrains IDEs.
+    Includes BGM Dark and BGM Light with full UI theming.
+  ]]></description>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="bgm-dark" path="/bgm-dark.theme.json" />
+    <themeProvider id="bgm-light" path="/bgm-light.theme.json" />
+  </extensions>
+</idea-plugin>
